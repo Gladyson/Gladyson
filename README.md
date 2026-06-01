@@ -1,9 +1,9 @@
 # 👨‍💻 Gladyson Alves
 
-**Analista de Sistemas | Full Stack Developer | Arquiteto de Software**
+**Analista de Sistemas | Full Stack Developer**
 
 Belo Horizonte, MG — Brasil  
-[![Email](https://img.shields.io/badge/-gladyson_alves@hotmail.com-0078D4?logo=microsoft-outlook&logoColor=white)](mailto:gladyson_alves@hotmail.com)
+[![Email](https://img.shields.io/badge/-gladyson.alves@gmail.com-0078D4?logo=gmail&logoColor=white)](mailto:gladyson.alves@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-gladyson--alves-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/gladyson-alves)
 [![GitHub](https://img.shields.io/badge/-gladysonss-181717?logo=github&logoColor=white)](https://github.com/gladysonss)
 
@@ -130,7 +130,7 @@ Agendamento de mídias sociais com inteligência artificial. Automação de publ
 ## 📚 Formação & Certificações
 
 - Bacharelado em Sistema de Informação
-- Prática em Angular, Node.js, React e TypeScript
+- Especialização prática em Angular, Node.js, React e TypeScript
 - Machine Learning & Data Science (projetos com Python, TensorFlow, Jupyter)
 - Metodologias Ágeis (Scrum)
 
@@ -138,9 +138,10 @@ Agendamento de mídias sociais com inteligência artificial. Automação de publ
 
 ## 🌐 Contato
 
-- **E-mail:** [gladyson_alves@hotmail.com](mailto:gladyson_alves@hotmail.com)
+- **E-mail:** [gladyson.alves@gmail.com](mailto:gladyson.alves@gmail.com)
 - **LinkedIn:** [linkedin.com/in/gladyson-alves](https://linkedin.com/in/gladyson-alves)
 - **GitHub:** [github.com/gladysonss](https://github.com/gladysonss)
+- **Portfolio:** [Em breve](http://localhost:4200)
 
 ---
 
