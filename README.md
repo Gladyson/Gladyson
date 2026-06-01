@@ -11,7 +11,7 @@ Belo Horizonte, MG — Brasil
 
 ## 📋 Resumo Profissional
 
-Analista de Sistemas com mais de **3 anos de experiência** em análise, projeto e desenvolvimento de soluções de software. Atuação em todo o ciclo de vida de sistemas — da concepção e levantamento de requisitos à arquitetura, implementação, deploy e manutenção.
+Analista de Sistemas com mais de **3 anos de experiência** em análise, projeto e desenvolvimento de soluções de software. Atuação em todo o ciclo de vida de sistemas da concepção e levantamento de requisitos à arquitetura, implementação, deploy e manutenção.
 
 Combino **visão estratégica** com **excelência técnica** para entregar sistemas escaláveis, de alto desempenho e alinhados às necessidades do negócio. Experiência sólida em arquitetura de microsserviços, cloud computing, integração de sistemas e automação de processos.
 
